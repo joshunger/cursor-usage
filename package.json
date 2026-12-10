@@ -1,0 +1,33 @@
+{
+  "name": "cursor-usage",
+  "version": "0.3.0",
+  "description": "CLI for Cursor usage, spend and cycle limits, with per-day breakdowns, CSV export and warning thresholds.",
+  "license": "MIT",
+  "author": "cursor-usage contributors",
+  "type": "module",
+  "bin": {
+    "cursor-usage": "bin/cursor-usage.js"
+  },
+  "exports": {
+    ".": "./src/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["cursor", "usage", "spend", "cli", "ai", "tokens", "llm", "rate-limit", "subscription"],
+  "peerDependencies": {
+    "@napi-rs/keyring": ">=1"
+  },
+  "peerDependenciesMeta": {
+    "@napi-rs/keyring": {
+      "optional": true
+    }
+  }
+}
